@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>GPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Student Academic Dashboard</h2>
+    </header>
+
+    <div class="layout">
+
+        <div class="menu">
+            <h3>Student Portal</h3>
+
+            <nav>
+                <a href="index.html">View Grades</a>
+                <a href="grade.html">Grade Checker</a>
+                <a href="gpa.html">GPA Calculator</a>
+                <a href="courses.html">My Courses</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+
+        <main>
+            <h1>GPA Calculator</h1>
+            <p>Calculate your GPA for the current semester.</p>
+
+            <div class="gpa-box">
+
+                <div class="gpa-header">
+                    <h2>Course Information</h2>
+                </div>
+
+                <div class="course-row">
+                    <h3>Course 1</h3>
+                    <label>Course Name</label>
+                    <input id="course1">
+
+                    <label>Credits</label>
+                    <input id="credit1">
+
+                    <label>Grade</label>
+                    <input id="grade1">
+                </div>
+
+                <div class="course-row">
+                    <h3>Course 2</h3>
+                    <label>Course Name</label>
+                    <input id="course2">
+
+                    <label>Credits</label>
+                    <input id="credit2">
+
+                    <label>Grade</label>
+                    <input id="grade2">
+                </div>
+
+                <div class="course-row">
+                    <h3>Course 3</h3>
+                    <label>Course Name</label>
+                    <input id="course3">
+
+                    <label>Credits</label>
+                    <input id="credit3">
+
+                    <label>Grade</label>
+                    <input id="grade3">
+                </div>
+
+                <div class="course-row">
+                    <h3>Course 4</h3>
+                    <label>Course Name</label>
+                    <input id="course4">
+
+                    <label>Credits</label>
+                    <input id="credit4">
+
+                    <label>Grade</label>
+                    <input id="grade4">
+                </div>
+
+                <div class="gpa-buttons">
+                    <button onclick="calculateGPA()">Calculate GPA</button>
+                    <button onclick="clearGPA()">Clear</button>
+                </div>
+
+                <p id="gpaMessage"></p>
+
+                <div id="gpaResult"></div>
+
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Student Academic Dashboard &copy; 2026</p>
+    </footer>
+
+    <script src="myScript.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,378 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+header {
+    height: 75px;
+    background-color: white;
+    border-top: 8px solid #008080;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+}
+
+header h2 {
+    color: #008080;
+}
+
+.layout {
+    display: flex;
+    min-height: 700px;
+}
+
+.menu {
+    width: 230px;
+    background-color: #008080;
+    padding: 20px;
+}
+
+.menu h3 {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 10px;
+    border-bottom: 1px solid #66b3b3;
+}
+
+.menu a:hover {
+    background-color: #006666;
+}
+
+.menu .selected {
+    background-color: #006666;
+    font-weight: bold;
+}
+
+main {
+    flex: 1;
+    padding: 30px;
+}
+
+main h1 {
+    color: #006666;
+}
+
+main > p {
+    color: #555;
+}
+
+.summary {
+    display: flex;
+    border: 1px solid #008080;
+    background-color: white;
+    margin-bottom: 25px;
+}
+
+.summary-box {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    border-right: 1px solid #008080;
+}
+
+.summary-box:last-child {
+    border-right: none;
+}
+
+.summary-box h3 {
+    color: #666;
+    margin: 0;
+}
+
+.summary-box p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #008080;
+}
+
+.student-info {
+    background-color: white;
+    border: 1px solid #008080;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.student-info p {
+    margin: 5px 0;
+}
+
+.grades {
+    background-color: white;
+    border: 1px solid #008080;
+}
+
+.grades h2 {
+    background-color: #008080;
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #006666;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border: 1px solid #aaa;
+}
+
+.checker {
+    background-color: white;
+    border: 1px solid #008080;
+    padding: 25px;
+    max-width: 600px;
+}
+
+.checker h2 {
+    color: #006666;
+}
+
+.checker label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #006666;
+}
+
+.checker input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #999;
+}
+
+.checker button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #008080;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.checker button:hover {
+    background-color: #006666;
+}
+
+#message {
+    color: red;
+}
+
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e6f5f5;
+    border-left: 5px solid #008080;
+}
+
+#result h2 {
+    color: #006666;
+}
+
+.gpa-box {
+    background-color: white;
+    border: 1px solid #008080;
+    max-width: 850px;
+}
+
+.gpa-header {
+    background-color: #008080;
+    color: white;
+    padding: 5px 20px;
+}
+
+.gpa-header h2 {
+    margin: 10px 0;
+}
+
+.course-row {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.course-row h3 {
+    color: #006666;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.course-inputs {
+    display: flex;
+    gap: 20px;
+}
+
+.course-inputs div {
+    display: flex;
+    flex-direction: column;
+}
+
+.course-inputs div:first-child {
+    flex: 1;
+}
+
+.course-inputs label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.course-inputs input {
+    padding: 10px;
+    border: 1px solid #aaa;
+}
+
+.gpa-buttons {
+    padding: 20px;
+    text-align: center;
+}
+
+.gpa-buttons button {
+    padding: 11px 25px;
+    margin: 5px;
+    background-color: #008080;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.gpa-buttons button:hover {
+    background-color: #006666;
+}
+
+#gpaMessage {
+    color: red;
+    padding-left: 20px;
+}
+
+#gpaResult {
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    background-color: #e6f5f5;
+    border: 1px solid #008080;
+}
+
+#gpaResult h2 {
+    color: #006666;
+    margin-bottom: 5px;
+}
+
+#gpaResult p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #008080;
+}
+
+.course-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.course-card {
+    background-color: white;
+    border: 1px solid #008080;
+    width: 250px;
+    padding: 20px;
+}
+
+.course-card h2 {
+    color: #008080;
+}
+
+.course-card p {
+    color: #555;
+}
+
+.course-card strong {
+    font-size: 30px;
+    color: #008080;
+}
+
+.about {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #008080;
+    max-width: 800px;
+}
+
+.about h2 {
+    color: #006666;
+}
+
+.about li {
+    margin: 10px;
+}
+
+footer {
+    background-color: #006666;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media screen and (max-width: 700px) {
+    .layout {
+        display: block;
+    }
+
+    .menu {
+        width: auto;
+    }
+
+    .summary {
+        display: block;
+    }
+
+    .summary-box {
+        border-right: none;
+        border-bottom: 1px solid #008080;
+    }
+
+    .student-info {
+        display: block;
+    }
+
+    .course-inputs {
+        display: block;
+    }
+
+    .course-inputs div {
+        margin-bottom: 15px;
+    }
+
+    .course-inputs input {
+        width: 90%;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th {
+        padding: 8px;
+    }
+
+    td {
+        padding: 8px;
+    }
+}
